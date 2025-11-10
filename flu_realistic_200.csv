@@ -1,0 +1,201 @@
+Fever,Cough,BodyPain,Headache,Fatigue,SoreThroat,NasalCongestion,Flu_Type
+Mild,Mild,Yes,No,Low,No,Yes,Common Cold
+Mild,Mild,No,Yes,Medium,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+High,Severe,Yes,No,Medium,No,Yes,Seasonal Flu
+Mild,Severe,No,Yes,Low,Yes,Yes,Common Cold
+Mild,Mild,Yes,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,Medium,Yes,Yes,COVID-like
+Mild,Mild,No,No,Low,No,Yes,Common Cold
+Mild,Mild,No,Yes,High,No,Yes,Seasonal Flu
+Mild,Severe,No,No,Low,Yes,Yes,Common Cold
+None,None,No,No,None,No,No,No Flu
+High,Mild,Yes,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Mild,No,Yes,High,Yes,No,Seasonal Flu
+Mild,Severe,Yes,No,High,Yes,No,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+Mild,Severe,Yes,Yes,Medium,No,Yes,Seasonal Flu
+Mild,Mild,No,No,High,Yes,Yes,Seasonal Flu
+Mild,Mild,Yes,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Severe,No,No,Low,Yes,Yes,Common Cold
+None,Mild,No,No,Low,Yes,Yes,Common Cold
+Mild,Severe,Yes,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Mild,Yes,No,High,Yes,Yes,Seasonal Flu
+High,Mild,Yes,No,High,Yes,No,Seasonal Flu
+High,Mild,Yes,Yes,High,Yes,Yes,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+Mild,Severe,Yes,No,High,Yes,Yes,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+None,Mild,No,Yes,Low,Yes,Yes,Common Cold
+High,Severe,No,No,Medium,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,None,No,No,None,No,No,No Flu
+None,Mild,No,No,Low,Yes,Yes,Common Cold
+Mild,Mild,No,No,Medium,Yes,Yes,Common Cold
+Mild,Mild,No,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,Medium,Yes,No,Seasonal Flu
+Mild,Mild,No,Yes,Medium,No,Yes,Common Cold
+High,Severe,Yes,No,Medium,Yes,Yes,Seasonal Flu
+Mild,Mild,No,Yes,Medium,No,No,Common Cold
+None,None,No,No,None,No,No,No Flu
+Mild,Severe,No,Yes,High,Yes,Yes,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+None,None,No,No,None,No,No,No Flu
+Mild,Mild,Yes,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Mild,No,Yes,Low,Yes,Yes,Common Cold
+Mild,Mild,No,No,Medium,No,Yes,Common Cold
+Mild,Mild,Yes,Yes,Low,Yes,Yes,Common Cold
+Mild,Mild,No,No,Medium,Yes,Yes,Common Cold
+None,Mild,No,No,Medium,No,Yes,Common Cold
+Mild,Mild,No,No,Medium,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,None,No,No,None,No,No,No Flu
+None,None,No,No,None,No,No,No Flu
+None,Severe,No,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,Medium,Yes,No,COVID-like
+High,Severe,Yes,No,Medium,Yes,Yes,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+Mild,Mild,No,No,Low,Yes,Yes,Common Cold
+High,Severe,No,Yes,Medium,Yes,No,Seasonal Flu
+Mild,Severe,No,No,Low,Yes,Yes,Common Cold
+Mild,Severe,Yes,No,Medium,Yes,Yes,Common Cold
+Mild,Severe,No,No,Low,Yes,Yes,Common Cold
+High,Mild,No,Yes,High,Yes,Yes,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+Mild,Mild,No,Yes,Low,Yes,Yes,Common Cold
+None,Severe,No,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+High,Mild,Yes,Yes,Medium,Yes,Yes,Seasonal Flu
+None,Mild,No,Yes,Medium,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,Mild,Yes,No,Low,Yes,Yes,Common Cold
+High,Mild,Yes,Yes,Medium,Yes,Yes,Seasonal Flu
+High,Severe,Yes,No,High,Yes,Yes,Seasonal Flu
+Mild,Mild,No,Yes,Medium,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,High,Yes,No,Seasonal Flu
+Mild,Mild,Yes,Yes,High,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+Mild,Mild,No,No,Low,Yes,Yes,Common Cold
+Mild,Mild,No,Yes,Low,Yes,Yes,Common Cold
+Mild,Severe,Yes,Yes,Low,Yes,Yes,Common Cold
+None,Mild,No,Yes,Low,Yes,Yes,Common Cold
+Mild,Severe,No,Yes,Medium,Yes,Yes,Seasonal Flu
+Mild,Mild,No,No,Medium,Yes,Yes,Common Cold
+Mild,Mild,Yes,No,Low,No,Yes,Common Cold
+Mild,Severe,No,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,Mild,No,No,Medium,Yes,Yes,Common Cold
+None,None,No,No,None,No,No,No Flu
+High,Mild,Yes,Yes,Medium,Yes,No,Seasonal Flu
+Mild,Mild,Yes,Yes,Medium,Yes,Yes,Seasonal Flu
+High,Mild,No,Yes,Medium,Yes,Yes,Seasonal Flu
+Mild,Mild,Yes,Yes,Low,Yes,Yes,Common Cold
+Mild,Mild,No,Yes,Low,Yes,Yes,Common Cold
+Mild,Severe,Yes,No,Low,No,Yes,Common Cold
+High,Mild,No,Yes,High,No,Yes,Seasonal Flu
+Mild,Mild,No,Yes,Low,No,Yes,Common Cold
+Mild,Mild,No,Yes,Low,Yes,Yes,Common Cold
+Mild,Severe,Yes,No,High,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+Mild,Mild,No,No,Medium,Yes,Yes,Common Cold
+Mild,Mild,Yes,No,High,No,Yes,Seasonal Flu
+High,Mild,Yes,Yes,Medium,No,No,Seasonal Flu
+Mild,Mild,No,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Mild,Yes,Yes,Medium,No,No,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+Mild,Mild,No,No,Medium,Yes,No,Common Cold
+High,Severe,Yes,No,Medium,Yes,No,Seasonal Flu
+Mild,Mild,Yes,Yes,Medium,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,Medium,Yes,No,COVID-like
+Mild,Mild,Yes,No,Medium,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,None,No,No,None,No,No,No Flu
+High,Mild,Yes,Yes,Medium,Yes,No,Seasonal Flu
+Mild,Severe,No,No,Medium,Yes,Yes,Common Cold
+None,None,No,No,None,No,No,No Flu
+High,Mild,Yes,Yes,High,No,No,Seasonal Flu
+High,Mild,Yes,Yes,Medium,Yes,Yes,Seasonal Flu
+Mild,Mild,No,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,No,High,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,None,No,No,None,No,No,No Flu
+Mild,Severe,Yes,No,Medium,No,Yes,Common Cold
+None,None,No,No,None,No,No,No Flu
+None,None,No,No,None,No,No,No Flu
+High,Severe,Yes,Yes,Medium,Yes,Yes,Seasonal Flu
+None,Mild,No,No,Low,Yes,Yes,Common Cold
+Mild,Severe,No,Yes,High,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+High,Mild,No,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Mild,Yes,No,Low,Yes,Yes,Common Cold
+Mild,Severe,No,Yes,Medium,Yes,Yes,Seasonal Flu
+Mild,Mild,No,No,Low,Yes,Yes,Common Cold
+Mild,Mild,Yes,Yes,High,Yes,No,Seasonal Flu
+None,Mild,No,Yes,Low,Yes,Yes,Common Cold
+High,Mild,Yes,No,Medium,No,No,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,Mild,No,Yes,Low,Yes,Yes,Common Cold
+None,None,No,No,None,No,No,No Flu
+Mild,Mild,No,No,Low,No,Yes,Common Cold
+Mild,Severe,No,Yes,Medium,Yes,Yes,Common Cold
+None,None,No,No,None,No,No,No Flu
+High,Severe,Yes,Yes,Medium,Yes,No,COVID-like
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,None,No,No,None,No,No,No Flu
+Mild,Mild,Yes,Yes,High,Yes,No,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,Yes,COVID-like
+None,Mild,No,No,Low,Yes,Yes,Common Cold
+Mild,Mild,No,No,Low,Yes,No,Common Cold
+High,Mild,No,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Severe,No,Yes,Low,Yes,Yes,Common Cold
+Mild,Severe,No,No,Medium,Yes,No,Common Cold
+High,Severe,Yes,No,Medium,No,No,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+High,Severe,Yes,Yes,Medium,Yes,Yes,COVID-like
+None,None,No,No,None,No,No,No Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+Mild,Severe,Yes,Yes,Low,Yes,Yes,Common Cold
+None,Mild,Yes,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,Medium,Yes,Yes,Seasonal Flu
+Mild,Severe,No,No,Low,Yes,Yes,Common Cold
+Mild,Mild,No,Yes,Low,Yes,No,Common Cold
+High,Severe,Yes,No,High,Yes,Yes,Seasonal Flu
+Mild,Severe,Yes,No,Low,Yes,Yes,Common Cold
+Mild,Mild,No,No,Medium,Yes,Yes,Common Cold
+Mild,Mild,No,No,High,Yes,Yes,Seasonal Flu
+High,Mild,Yes,No,Medium,No,No,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+High,Mild,Yes,Yes,High,Yes,Yes,Seasonal Flu
+Mild,Mild,Yes,No,Medium,Yes,Yes,Common Cold
+Mild,Mild,No,No,Medium,Yes,Yes,Common Cold
+Mild,Severe,Yes,Yes,Medium,Yes,Yes,Common Cold
+Mild,Mild,Yes,Yes,Medium,Yes,Yes,Common Cold
+Mild,Severe,No,No,Low,No,Yes,Common Cold
+None,Mild,Yes,No,Low,Yes,Yes,Common Cold
+Mild,Mild,No,No,Low,Yes,No,Common Cold
+High,Mild,Yes,Yes,Medium,No,Yes,Seasonal Flu
+Mild,Severe,Yes,No,Medium,No,Yes,Common Cold
+High,Mild,No,Yes,High,Yes,No,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,Yes,COVID-like
+High,Severe,Yes,Yes,High,No,No,Seasonal Flu
+Mild,Severe,No,Yes,High,No,Yes,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+Mild,Mild,No,Yes,High,Yes,Yes,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+High,Severe,Yes,Yes,High,Yes,No,COVID-like
+None,Mild,Yes,No,Low,Yes,Yes,Common Cold
+High,Severe,Yes,Yes,Medium,Yes,Yes,COVID-like
+None,Mild,Yes,Yes,Low,Yes,Yes,Common Cold
+High,Severe,Yes,No,Medium,Yes,No,Seasonal Flu
+High,Severe,Yes,Yes,High,Yes,Yes,COVID-like
+High,Severe,Yes,No,Medium,Yes,Yes,Seasonal Flu
+None,None,No,No,None,No,No,No Flu
+Mild,Severe,Yes,No,Medium,Yes,Yes,Seasonal Flu
+High,Mild,No,Yes,Medium,Yes,Yes,Seasonal Flu
+Mild,Severe,No,Yes,High,Yes,No,Seasonal Flu
+None,Mild,No,Yes,Medium,Yes,Yes,Common Cold
+None,None,No,No,None,No,No,No Flu
+None,None,No,No,None,No,No,No Flu
